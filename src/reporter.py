@@ -4,4 +4,9 @@ class DataFrameReporter:
         self.percent_format = percent_format
         self.include_all = include_all
 
-        
+        def show_report(self, df, title=None):
+        if title:
+            print(title)
+    
+        print('Количество столбцов:', df.shape[1])
+        print('Количество строк:', df.shape[0])
